@@ -1,0 +1,88 @@
+{
+  "pass": true,
+  "libs": {
+    "libclient": {
+      "path": "build/libs/libclient.lib",
+      "members": 9,
+      "bytes": 238276,
+      "sha256": "af12393c8fe5e17556dfd18bb8f949d440ff1c544306d10e32b741e959c4fc12"
+    },
+    "librpc": {
+      "path": "build/libs/librpc.lib",
+      "members": 9,
+      "bytes": 123086,
+      "sha256": "85d8a915c683780e4aca951091aa7f13756dfd567a08cf0060e3ad28193cb247"
+    },
+    "libsupp": {
+      "path": "build/libs/libsupp.lib",
+      "members": 74,
+      "bytes": 926366,
+      "sha256": "28ab345a88a184ec01e8b79d79883e2f4c643ffcca4f2b70886c72e71ee0d8da"
+    }
+  },
+  "verify": {
+    "text_covered": 142656,
+    "text_total": 142656,
+    "exact_vas": 1351,
+    "gaps": 0,
+    "init_hits": {
+      "support/debug.cpp:_$E1": [
+        "0x4745b0"
+      ],
+      "sys/enviro.cpp:_$E1": [
+        "0x4745a0",
+        "0x4745d0"
+      ],
+      "sys/enviro.cpp:_$E2": [
+        "0x474af0"
+      ],
+      "sys/errorlog.cpp:_$E1": [
+        "0x4745a0",
+        "0x4745d0"
+      ],
+      "sys/errorlog.cpp:_$E2": [
+        "0x474b30"
+      ],
+      "sys/signaler.cpp:_$E1": [
+        "0x474550"
+      ]
+    },
+    "jptables_exact": true,
+    "jptables_bytes": 169348,
+    "p4tags_exact": true,
+    "p4tags_bytes": 2290,
+    "error_ids_matched": 75,
+    "error_ids_missing": 0,
+    "comp_ids_all_92": {
+      "c_9466": 12,
+      "cpp_9466": 80,
+      "other": 0
+    }
+  },
+  "link_probe": {
+    "vc70_c": 12,
+    "vc70_cpp": 77,
+    "vc70_total": 89
+  },
+  "whole_binary_relink": {
+    "vc70_c": 12,
+    "vc70_cpp": 77,
+    "oldnames_105_2067": 17,
+    "text_exact_objs": 83,
+    "text_total_objs": 83,
+    "text_exact_bytes": 142656,
+    "text_total_bytes": 142656,
+    "text_delta_bytes": 0,
+    "text_ptrs_exact": 1669,
+    "text_ptrs_total": 1669,
+    "inits_exact": 6,
+    "rdata_exact_bytes": 20920,
+    "rdata_total_bytes": 20920,
+    "rdata_ptrs_exact": 919,
+    "rdata_ptrs_total": 919,
+    "data_exact_bytes": 177524,
+    "data_total_bytes": 177524,
+    "data_ptrs_exact": 208,
+    "data_ptrs_total": 208
+  }
+}

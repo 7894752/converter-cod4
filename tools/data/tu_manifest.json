@@ -1,0 +1,1924 @@
+{
+  "schema": 1,
+  "tus": [
+    {
+      "tu": "assertive.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?InfoForPcAddress@@YAHPAXKPAD@Z",
+          "va": "0x0041FD40"
+        },
+        {
+          "symbol": "?GetModuleBase@@YGKPAXK@Z",
+          "va": "0x0041FEF0"
+        },
+        {
+          "symbol": "?StackTrace@@",
+          "va": "0x0041FFD0"
+        },
+        {
+          "symbol": "_Reminder",
+          "va": "0x00420290"
+        },
+        {
+          "symbol": "_MyAssertHandler",
+          "va": "0x004202C0"
+        }
+      ]
+    },
+    {
+      "tu": "NullVariable.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "ValueUpdated@NullVariable",
+          "va": "0x00420420"
+        },
+        {
+          "symbol": "?Updated@NullVariable@@UAEXXZ",
+          "va": "0x00420430"
+        },
+        {
+          "symbol": "??0NullVariable@@QAE@XZ",
+          "va": "0x00420440"
+        },
+        {
+          "symbol": "??_GNullVariable@@UAEPAXI@Z",
+          "va": "0x004204F0"
+        },
+        {
+          "symbol": "??1NullVariable@@UAE@XZ",
+          "va": "0x00420510"
+        }
+      ]
+    },
+    {
+      "tu": "Object.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "ValueUpdated@Object",
+          "va": "0x00420520"
+        },
+        {
+          "symbol": "?Updated@Object@@UAEXXZ",
+          "va": "0x004205E0"
+        },
+        {
+          "symbol": "??0Object@@",
+          "va": "0x00420600"
+        },
+        {
+          "symbol": "??_GObject@@UAEPAXI@Z",
+          "va": "0x00420770"
+        },
+        {
+          "symbol": "??1Object@@UAE@XZ",
+          "va": "0x00420790"
+        }
+      ]
+    },
+    {
+      "tu": "md4.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?MD4Init@@",
+          "va": "0x004207C0"
+        },
+        {
+          "symbol": "?Encode@@",
+          "va": "0x004207F0"
+        },
+        {
+          "symbol": "?Decode@@",
+          "va": "0x00420830"
+        },
+        {
+          "symbol": "?Com_BlockChecksumKey32@@",
+          "va": "0x00420870"
+        },
+        {
+          "symbol": "?MD4Transform@@",
+          "va": "0x00420920"
+        },
+        {
+          "symbol": "?MD4Update@@",
+          "va": "0x00420F70"
+        },
+        {
+          "symbol": "?MD4Final@@",
+          "va": "0x00421030"
+        },
+        {
+          "symbol": "?Com_BlockChecksum128@@",
+          "va": "0x00421100"
+        },
+        {
+          "symbol": "?Com_BlockChecksum@@",
+          "va": "0x00421180"
+        }
+      ]
+    },
+    {
+      "tu": "OpConditional.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0TempVariable@@QAE@XZ",
+          "va": "0x00421530"
+        },
+        {
+          "symbol": "?Destroy@TempVariable@@UAEXXZ",
+          "va": "0x00421550"
+        },
+        {
+          "symbol": "??1TempVariable@@UAE@XZ",
+          "va": "0x00421560"
+        },
+        {
+          "symbol": "??_GTempVariable@@UAEPAXI@Z",
+          "va": "0x00421570"
+        },
+        {
+          "symbol": "??1OpConditional@@UAE@XZ",
+          "va": "0x00421590"
+        },
+        {
+          "symbol": "ValueUpdated@OpConditional",
+          "va": "0x00421600"
+        },
+        {
+          "symbol": "??_GOpConditional@@UAEPAXI@Z",
+          "va": "0x00421660"
+        },
+        {
+          "symbol": "?Updated@OpConditional@@UAEXXZ",
+          "va": "0x00421680"
+        },
+        {
+          "symbol": "??0OpConditional@@QAE@PAVVariable@@00@Z",
+          "va": "0x004216E0"
+        }
+      ]
+    },
+    {
+      "tu": "OpEquality.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??1OpEquality@@UAE@XZ",
+          "va": "0x00421830"
+        },
+        {
+          "symbol": "ValueUpdated@OpEquality",
+          "va": "0x004218A0"
+        },
+        {
+          "symbol": "?Updated@OpEquality@@UAEXXZ",
+          "va": "0x00421900"
+        },
+        {
+          "symbol": "??_GOpEquality@@UAEPAXI@Z",
+          "va": "0x00421A10"
+        },
+        {
+          "symbol": "??0OpEquality@@QAE@PAVVariable@@0@Z",
+          "va": "0x00421A30"
+        }
+      ]
+    },
+    {
+      "tu": "OpInequality.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??1OpInequality@@UAE@XZ",
+          "va": "0x00421C70"
+        },
+        {
+          "symbol": "ValueUpdated@OpInequality",
+          "va": "0x00421CE0"
+        },
+        {
+          "symbol": "?Updated@OpInequality@@UAEXXZ",
+          "va": "0x00421D40"
+        },
+        {
+          "symbol": "??_GOpInequality@@UAEPAXI@Z",
+          "va": "0x00421E50"
+        },
+        {
+          "symbol": "??0OpInequality@@QAE@PAVVariable@@0@Z",
+          "va": "0x00421E70"
+        }
+      ]
+    },
+    {
+      "tu": "OpLogicalAnd.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??1OpLogicalAnd@@UAE@XZ",
+          "va": "0x004220B0"
+        },
+        {
+          "symbol": "ValueUpdated@OpLogicalAnd",
+          "va": "0x00422120"
+        },
+        {
+          "symbol": "?Updated@OpLogicalAnd@@UAEXXZ",
+          "va": "0x00422180"
+        },
+        {
+          "symbol": "??_GOpLogicalAnd@@UAEPAXI@Z",
+          "va": "0x004221E0"
+        },
+        {
+          "symbol": "??0OpLogicalAnd@@QAE@PAVVariable@@0@Z",
+          "va": "0x00422200"
+        }
+      ]
+    },
+    {
+      "tu": "OpLogicalOr.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??1OpLogicalOr@@UAE@XZ",
+          "va": "0x00422440"
+        },
+        {
+          "symbol": "ValueUpdated@OpLogicalOr",
+          "va": "0x004224B0"
+        },
+        {
+          "symbol": "?Updated@OpLogicalOr@@UAEXXZ",
+          "va": "0x00422510"
+        },
+        {
+          "symbol": "??_GOpLogicalOr@@UAEPAXI@Z",
+          "va": "0x00422570"
+        },
+        {
+          "symbol": "??0OpLogicalOr@@QAE@PAVVariable@@0@Z",
+          "va": "0x00422590"
+        }
+      ]
+    },
+    {
+      "tu": "Type.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0Type@@QAE@XZ",
+          "va": "0x0042D620"
+        },
+        {
+          "symbol": "??1Type@@UAE@XZ",
+          "va": "0x0042D630"
+        },
+        {
+          "symbol": "?CreateVariable@Type@@UAEPAVVariable@@XZ",
+          "va": "0x0042D640"
+        },
+        {
+          "symbol": "?CastTypeVoid@Type@@UAEPAVTypeVoid@@XZ",
+          "va": "0x0042D6A0"
+        },
+        {
+          "symbol": "??_GType@@UAEPAXI@Z",
+          "va": "0x0042D730"
+        }
+      ]
+    },
+    {
+      "tu": "TypeColor.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0TypeColor@@QAE@MMMM@Z",
+          "va": "0x0042D750"
+        },
+        {
+          "symbol": "?CreateDefaultValue@TypeColor@@UAEPAVValue@@PAVVariable@@@Z",
+          "va": "0x0042D8B0"
+        },
+        {
+          "symbol": "?CastTypeColor@TypeColor@@UAEPAV1@XZ",
+          "va": "0x0042D910"
+        },
+        {
+          "symbol": "??_GTypeColor@@UAEPAXI@Z",
+          "va": "0x0042D920"
+        },
+        {
+          "symbol": "??1TypeColor@@UAE@XZ",
+          "va": "0x0042D940"
+        }
+      ]
+    },
+    {
+      "tu": "TypeData.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0TypeData@@QAE@XZ",
+          "va": "0x0042D950"
+        },
+        {
+          "symbol": "?CreateDefaultValue@TypeData@@UAEPAVValue@@PAVVariable@@@Z",
+          "va": "0x0042D970"
+        },
+        {
+          "symbol": "?CastTypeData@TypeData@@UAEPAV1@XZ",
+          "va": "0x0042D9D0"
+        },
+        {
+          "symbol": "??_GTypeData@@UAEPAXI@Z",
+          "va": "0x0042D9E0"
+        },
+        {
+          "symbol": "??1TypeData@@UAE@XZ",
+          "va": "0x0042DA00"
+        }
+      ]
+    },
+    {
+      "tu": "TypeEnum.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?CreateDefaultValue@TypeEnum@@UAEPAVValue@@PAVVariable@@@Z",
+          "va": "0x0042DA10"
+        },
+        {
+          "symbol": "?CastTypeEnum@TypeEnum@@UAEPAV1@XZ",
+          "va": "0x0042DA70"
+        },
+        {
+          "symbol": "?GetValue@TypeEnum@@",
+          "va": "0x0042DAA0"
+        },
+        {
+          "symbol": "??1TypeEnum@@UAE@XZ",
+          "va": "0x0042DC20"
+        },
+        {
+          "symbol": "??_GTypeEnum@@UAEPAXI@Z",
+          "va": "0x0042DCA0"
+        },
+        {
+          "symbol": "??0TypeEnum@@QAE@PAPBDPAHH@Z",
+          "va": "0x0042DCC0"
+        },
+        {
+          "symbol": "?GetName@TypeEnum@@",
+          "va": "0x0042DEC0"
+        }
+      ]
+    },
+    {
+      "tu": "TypeFloat.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0TypeFloat@@QAE@MMM@Z",
+          "va": "0x0042DF10"
+        },
+        {
+          "symbol": "?CreateDefaultValue@TypeFloat@@UAEPAVValue@@PAVVariable@@@Z",
+          "va": "0x0042DFA0"
+        },
+        {
+          "symbol": "?CastTypeFloat@TypeFloat@@UAEPAV1@XZ",
+          "va": "0x0042E000"
+        },
+        {
+          "symbol": "??_GTypeFloat@@UAEPAXI@Z",
+          "va": "0x0042E010"
+        },
+        {
+          "symbol": "??1TypeFloat@@UAE@XZ",
+          "va": "0x0042E030"
+        }
+      ]
+    },
+    {
+      "tu": "TypeInteger.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0TypeInteger@@QAE@HHH@Z",
+          "va": "0x0042E040"
+        },
+        {
+          "symbol": "?CreateDefaultValue@TypeInteger@@UAEPAVValue@@PAVVariable@@@Z",
+          "va": "0x0042E0C0"
+        },
+        {
+          "symbol": "?CastTypeInteger@TypeInteger@@UAEPAV1@XZ",
+          "va": "0x0042E120"
+        },
+        {
+          "symbol": "??_GTypeInteger@@UAEPAXI@Z",
+          "va": "0x0042E130"
+        },
+        {
+          "symbol": "??1TypeInteger@@UAE@XZ",
+          "va": "0x0042E150"
+        }
+      ]
+    },
+    {
+      "tu": "TypeMap.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0TypeMap@@QAE@XZ",
+          "va": "0x0042E160"
+        },
+        {
+          "symbol": "??0TypeMap@@QAE@PAVType@@@Z",
+          "va": "0x0042E180"
+        },
+        {
+          "symbol": "?CreateDefaultValue@TypeMap@@UAEPAVValue@@PAVVariable@@@Z",
+          "va": "0x0042E1A0"
+        },
+        {
+          "symbol": "?CastTypeMap@TypeMap@@UAEPAV1@XZ",
+          "va": "0x0042E250"
+        },
+        {
+          "symbol": "??_GTypeMap@@UAEPAXI@Z",
+          "va": "0x0042E260"
+        },
+        {
+          "symbol": "??1TypeMap@@UAE@XZ",
+          "va": "0x0042E280"
+        }
+      ]
+    },
+    {
+      "tu": "TypeRef.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0TypeIndirect@@QAE@XZ",
+          "va": "0x0042E290"
+        },
+        {
+          "symbol": "?CastTypeVoid@TypeIndirect@@UAEPAVTypeVoid@@XZ",
+          "va": "0x0042E2B0"
+        },
+        {
+          "symbol": "?CastTypeColor@TypeIndirect@@UAEPAVTypeColor@@XZ",
+          "va": "0x0042E300"
+        },
+        {
+          "symbol": "?CastTypeData@TypeIndirect@@UAEPAVTypeData@@XZ",
+          "va": "0x0042E350"
+        },
+        {
+          "symbol": "?CastTypeEnum@TypeIndirect@@UAEPAVTypeEnum@@XZ",
+          "va": "0x0042E3A0"
+        },
+        {
+          "symbol": "?CastTypeFloat@TypeIndirect@@UAEPAVTypeFloat@@XZ",
+          "va": "0x0042E3F0"
+        },
+        {
+          "symbol": "?CastTypeInteger@TypeIndirect@@UAEPAVTypeInteger@@XZ",
+          "va": "0x0042E440"
+        },
+        {
+          "symbol": "?CastTypeMap@TypeIndirect@@UAEPAVTypeMap@@XZ",
+          "va": "0x0042E490"
+        },
+        {
+          "symbol": "?CastTypeString@TypeIndirect@@UAEPAVTypeString@@XZ",
+          "va": "0x0042E4E0"
+        },
+        {
+          "symbol": "?CastTypeStruct@TypeIndirect@@UAEPAVTypeStruct@@XZ",
+          "va": "0x0042E530"
+        },
+        {
+          "symbol": "?CreateDefaultValue@TypeIndirect@@UAEPAVValue@@PAVVariable@@@Z",
+          "va": "0x0042E580"
+        },
+        {
+          "symbol": "??_GTypeIndirect@@UAEPAXI@Z",
+          "va": "0x0042E5C0"
+        },
+        {
+          "symbol": "??1TypeIndirect@@UAE@XZ",
+          "va": "0x0042E5E0"
+        }
+      ]
+    },
+    {
+      "tu": "TypeString.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?CreateDefaultValue@TypeString@@UAEPAVValue@@PAVVariable@@@Z",
+          "va": "0x0042E5F0"
+        },
+        {
+          "symbol": "?CastTypeString@TypeString@@UAEPAV1@XZ",
+          "va": "0x0042E650"
+        },
+        {
+          "symbol": "??0TypeString@@",
+          "va": "0x0042E660"
+        },
+        {
+          "symbol": "??_GTypeString@@UAEPAXI@Z",
+          "va": "0x0042E6E0"
+        },
+        {
+          "symbol": "??1TypeString@@UAE@XZ",
+          "va": "0x0042E700"
+        }
+      ]
+    },
+    {
+      "tu": "TypeStruct.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?CreateDefaultValue@TypeStruct@@UAEPAVValue@@PAVVariable@@@Z",
+          "va": "0x0042E730"
+        },
+        {
+          "symbol": "?CastTypeStruct@TypeStruct@@UAEPAV1@XZ",
+          "va": "0x0042E790"
+        },
+        {
+          "symbol": "??0TypeStruct@@QAE@XZ",
+          "va": "0x0042EEA0"
+        },
+        {
+          "symbol": "??_GTypeStruct@@UAEPAXI@Z",
+          "va": "0x0042EF10"
+        },
+        {
+          "symbol": "??1TypeStruct@@UAE@XZ",
+          "va": "0x0042EF30"
+        }
+      ]
+    },
+    {
+      "tu": "TypeVoid.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0TypeVoid@@QAE@XZ",
+          "va": "0x0042EFB0"
+        },
+        {
+          "symbol": "?CreateDefaultValue@TypeVoid@@UAEPAVValue@@PAVVariable@@@Z",
+          "va": "0x0042EFD0"
+        },
+        {
+          "symbol": "?CastTypeVoid@TypeVoid@@UAEPAV1@XZ",
+          "va": "0x0042F010"
+        },
+        {
+          "symbol": "??_GTypeVoid@@UAEPAXI@Z",
+          "va": "0x0042F020"
+        },
+        {
+          "symbol": "??1TypeVoid@@UAE@XZ",
+          "va": "0x0042F040"
+        }
+      ]
+    },
+    {
+      "tu": "Value.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0Value@@",
+          "va": "0x00433BF0"
+        },
+        {
+          "symbol": "?GetList@Value@@",
+          "va": "0x00433C50"
+        },
+        {
+          "symbol": "??1Value@@",
+          "va": "0x00433C90"
+        },
+        {
+          "symbol": "?ProcessEvent@Value@@",
+          "va": "0x00433CA0"
+        },
+        {
+          "symbol": "?RemoveVariable@Value@@",
+          "va": "0x00433CB0"
+        },
+        {
+          "symbol": "?Updated@Value@@",
+          "va": "0x00433CC0"
+        },
+        {
+          "symbol": "??_GValue@@",
+          "va": "0x00433D10"
+        },
+        {
+          "symbol": "?CastString@Value@@",
+          "va": "0x00433D30"
+        }
+      ]
+    },
+    {
+      "tu": "ValueColor.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?StringBufferAppend@@",
+          "va": "0x00433D60"
+        },
+        {
+          "symbol": "??0ValueColor@@QAE@PAVVariable@@@Z",
+          "va": "0x00433DE0"
+        },
+        {
+          "symbol": "??0ValueColor@@QAE@MMMMPAVVariable@@@Z",
+          "va": "0x00433E70"
+        },
+        {
+          "symbol": "?toScript@ValueColor@@",
+          "va": "0x00433EB0"
+        },
+        {
+          "symbol": "?SetColor@ValueColor@@",
+          "va": "0x00433F40"
+        },
+        {
+          "symbol": "??_GValueColor@@",
+          "va": "0x00433F90"
+        },
+        {
+          "symbol": "??1ValueColor@@",
+          "va": "0x00433FB0"
+        },
+        {
+          "symbol": "?SetString@ValueColor@@",
+          "va": "0x00433FC0"
+        },
+        {
+          "symbol": "?fromString@ValueColor@@",
+          "va": "0x00434000"
+        },
+        {
+          "symbol": "?fromScript@ValueColor@@",
+          "va": "0x00434080"
+        },
+        {
+          "symbol": "?CastString@ValueColor@@",
+          "va": "0x00434160"
+        }
+      ]
+    },
+    {
+      "tu": "ValueEnum.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?GetMaxValue@TypeEnum@@",
+          "va": "0x00434B50"
+        },
+        {
+          "symbol": "?SetValue@ValueEnum@@",
+          "va": "0x00434B60"
+        },
+        {
+          "symbol": "??0ValueEnum@@QAE@V?$basic_string",
+          "va": "0x00434BE0"
+        },
+        {
+          "symbol": "?fromString@ValueEnum@@",
+          "va": "0x00434C60"
+        },
+        {
+          "symbol": "??_GValueEnum@@",
+          "va": "0x00434CC0"
+        },
+        {
+          "symbol": "??1ValueEnum@@",
+          "va": "0x00434CE0"
+        },
+        {
+          "symbol": "?CastString@ValueEnum@@",
+          "va": "0x00434D10"
+        },
+        {
+          "symbol": "??0ValueEnum@@QAE@PAVVariable@@@Z",
+          "va": "0x00434D40",
+          "size": 225
+        },
+        {
+          "symbol": "?toScript@ValueEnum@@",
+          "va": "0x00434E30"
+        },
+        {
+          "symbol": "?fromScript@ValueEnum@@",
+          "va": "0x00434FA0"
+        }
+      ]
+    },
+    {
+      "tu": "ValueFloat.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?GetMin@TypeFloat@@",
+          "va": "0x00435050"
+        },
+        {
+          "symbol": "?GetMax@TypeFloat@@",
+          "va": "0x00435060"
+        },
+        {
+          "symbol": "??0ValueFloat@@QAE@PAVVariable@@@Z",
+          "va": "0x00435070"
+        },
+        {
+          "symbol": "??0ValueFloat@@QAE@NPAVVariable@@@Z",
+          "va": "0x004350D0",
+          "size": 32
+        },
+        {
+          "symbol": "?SetValue@ValueFloat@@",
+          "va": "0x004350F0",
+          "size": 15
+        },
+        {
+          "symbol": "??_GValueFloat@@",
+          "va": "0x00435100"
+        },
+        {
+          "symbol": "??1ValueFloat@@",
+          "va": "0x00435120"
+        },
+        {
+          "symbol": "?toScript@ValueFloat@@",
+          "va": "0x00435130"
+        },
+        {
+          "symbol": "?fromScript@ValueFloat@@",
+          "va": "0x00435200"
+        },
+        {
+          "symbol": "?fromString@ValueFloat@@",
+          "va": "0x00435230"
+        },
+        {
+          "symbol": "?CastString@ValueFloat@@",
+          "va": "0x004352A0"
+        }
+      ]
+    },
+    {
+      "tu": "ValueInteger.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?GetMin@TypeInteger@@",
+          "va": "0x00435330"
+        },
+        {
+          "symbol": "?GetMax@TypeInteger@@",
+          "va": "0x00435340"
+        },
+        {
+          "symbol": "??0ValueInteger@@QAE@PAVVariable@@@Z",
+          "va": "0x00435350"
+        },
+        {
+          "symbol": "??0ValueInteger@@QAE@HPAVVariable@@@Z",
+          "va": "0x004353B0",
+          "size": 32
+        },
+        {
+          "symbol": "?SetValue@ValueInteger@@",
+          "va": "0x004353D0",
+          "size": 15
+        },
+        {
+          "symbol": "??_GValueInteger@@",
+          "va": "0x004353E0"
+        },
+        {
+          "symbol": "??1ValueInteger@@",
+          "va": "0x00435400"
+        },
+        {
+          "symbol": "?toScript@ValueInteger@@",
+          "va": "0x00435410"
+        },
+        {
+          "symbol": "?fromScript@ValueInteger@@",
+          "va": "0x004354D0"
+        },
+        {
+          "symbol": "?fromString@ValueInteger@@",
+          "va": "0x00435500"
+        },
+        {
+          "symbol": "?CastString@ValueInteger@@",
+          "va": "0x00435570"
+        }
+      ]
+    },
+    {
+      "tu": "ValueScope.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0ValueScope@@",
+          "va": "0x00435F00"
+        },
+        {
+          "symbol": "?toScript@ValueScope@@",
+          "va": "0x00435F20"
+        },
+        {
+          "symbol": "?fromScript@ValueScope@@",
+          "va": "0x00435F60"
+        },
+        {
+          "symbol": "??_GValueScope@@",
+          "va": "0x00435FA0"
+        },
+        {
+          "symbol": "??1ValueScope@@",
+          "va": "0x00435FC0"
+        },
+        {
+          "symbol": "?fromString@ValueScope@@",
+          "va": "0x00435FD0"
+        }
+      ]
+    },
+    {
+      "tu": "ValueString.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?CastString@ValueString@@",
+          "va": "0x00436020"
+        },
+        {
+          "symbol": "??0ValueString@@",
+          "va": "0x00436050"
+        },
+        {
+          "symbol": "??_GValueString@@",
+          "va": "0x00436110"
+        },
+        {
+          "symbol": "??1ValueString@@",
+          "va": "0x00436130"
+        },
+        {
+          "symbol": "?toScript@ValueString@@",
+          "va": "0x00436160"
+        },
+        {
+          "symbol": "?fromScript@ValueString@@",
+          "va": "0x00436260"
+        },
+        {
+          "symbol": "?fromString@ValueString@@",
+          "va": "0x004362A0"
+        }
+      ]
+    },
+    {
+      "tu": "ValueData.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0ValueListener@@",
+          "va": "0x00434200"
+        },
+        {
+          "symbol": "?ValueUpdated@ValueListener@@",
+          "va": "0x00434210"
+        },
+        {
+          "symbol": "??0VariableListBase@@",
+          "va": "0x00434220"
+        },
+        {
+          "symbol": "?ClearList@ValueData@@",
+          "va": "0x00434230"
+        },
+        {
+          "symbol": "?GetList@ValueData@@",
+          "va": "0x00434250"
+        },
+        {
+          "symbol": "?GetVariable@ValueData@@",
+          "va": "0x00434260"
+        },
+        {
+          "symbol": "?Reload@ValueData@@",
+          "va": "0x004342B0"
+        },
+        {
+          "symbol": "??0ValueData@@",
+          "va": "0x00434330"
+        },
+        {
+          "symbol": "??1ValueData@@",
+          "va": "0x00434400"
+        },
+        {
+          "symbol": "?fromString@ValueData@@",
+          "va": "0x004344B0"
+        },
+        {
+          "symbol": "?CreateVariable@ValueData@@",
+          "va": "0x00434500"
+        },
+        {
+          "symbol": "??_GValueData@@",
+          "va": "0x00434550"
+        },
+        {
+          "symbol": "?toScript@ValueData@@",
+          "va": "0x00434570"
+        },
+        {
+          "symbol": "?SetType@ValueData@@",
+          "va": "0x00434740"
+        },
+        {
+          "symbol": "?fromScript@ValueData@@",
+          "va": "0x004348D0"
+        }
+      ]
+    },
+    {
+      "tu": "ValueMap.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0ValueMap@@",
+          "va": "0x004355F0"
+        },
+        {
+          "symbol": "?SortStrings@@",
+          "va": "0x00435650"
+        },
+        {
+          "symbol": "?Clear@ValueMap@@",
+          "va": "0x00435670"
+        },
+        {
+          "symbol": "?RemoveVariable@ValueMap@@",
+          "va": "0x00435680"
+        },
+        {
+          "symbol": "??1ValueMap@@",
+          "va": "0x004356B0"
+        },
+        {
+          "symbol": "??_GValueMap@@",
+          "va": "0x00435740"
+        },
+        {
+          "symbol": "?fromString@ValueMap@@",
+          "va": "0x00435780"
+        },
+        {
+          "symbol": "?CreateEntry@ValueMap@@",
+          "va": "0x004357D0"
+        },
+        {
+          "symbol": "?toScript@ValueMap@@",
+          "va": "0x00435850"
+        },
+        {
+          "symbol": "?fromScript@ValueMap@@",
+          "va": "0x00435B70"
+        },
+        {
+          "symbol": "?ProcessEvent@ValueMap@@",
+          "va": "0x00435D90"
+        }
+      ]
+    },
+    {
+      "tu": "ValueStruct.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?toScript@ValueStruct@@",
+          "va": "0x00436300"
+        },
+        {
+          "symbol": "?CopyFrom@ValueStruct@@",
+          "va": "0x00436360"
+        },
+        {
+          "symbol": "?RemoveVariable@ValueStruct@@",
+          "va": "0x00436390"
+        },
+        {
+          "symbol": "?GetList@ValueStruct@@",
+          "va": "0x004363A0"
+        },
+        {
+          "symbol": "?fromString@ValueStruct@@",
+          "va": "0x004363C0"
+        },
+        {
+          "symbol": "??0ValueStruct@@",
+          "va": "0x00436410"
+        },
+        {
+          "symbol": "??_GValueStruct@@",
+          "va": "0x00436540"
+        },
+        {
+          "symbol": "??1ValueStruct@@",
+          "va": "0x00436560"
+        },
+        {
+          "symbol": "?fromScript@ValueStruct@@",
+          "va": "0x004365B0"
+        }
+      ]
+    },
+    {
+      "tu": "Variable.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?ValueDestroyed@ValueListener@@",
+          "va": "0x004366F0"
+        },
+        {
+          "symbol": "??0VariableBase@@",
+          "va": "0x00436700"
+        },
+        {
+          "symbol": "?DestroyValue@Variable@@",
+          "va": "0x00436710"
+        },
+        {
+          "symbol": "?AddBefore@Variable@@",
+          "va": "0x00436730"
+        },
+        {
+          "symbol": "?Remove@Variable@@",
+          "va": "0x00436750"
+        },
+        {
+          "symbol": "?AddListener@Variable@@",
+          "va": "0x00436770"
+        },
+        {
+          "symbol": "?RemoveListener@Variable@@",
+          "va": "0x004367D0"
+        },
+        {
+          "symbol": "?CreateDefaultValue@Variable@@",
+          "va": "0x00436870"
+        },
+        {
+          "symbol": "?fromScript@Variable@@",
+          "va": "0x004368D0"
+        },
+        {
+          "symbol": "?ProcessEvent@Variable@@",
+          "va": "0x004368E0"
+        },
+        {
+          "symbol": "?ValueUpdated@Variable@@",
+          "va": "0x00436950"
+        },
+        {
+          "symbol": "?RemoveListener@TempVariable@@",
+          "va": "0x00436960"
+        },
+        {
+          "symbol": "?ValueDestroyed@TempVariable@@",
+          "va": "0x00436990"
+        },
+        {
+          "symbol": "?CreateDefaultValues@VariableList@@",
+          "va": "0x004369B0"
+        },
+        {
+          "symbol": "?InitValues@VariableList@@",
+          "va": "0x004369E0"
+        },
+        {
+          "symbol": "?CreateDefaultValue@VariableIndirect@@",
+          "va": "0x00436A30"
+        },
+        {
+          "symbol": "?DestroyValue@VariableIndirect@@",
+          "va": "0x00436A70"
+        },
+        {
+          "symbol": "??0Variable@@",
+          "va": "0x00437300"
+        },
+        {
+          "symbol": "??1Variable@@",
+          "va": "0x00437340"
+        },
+        {
+          "symbol": "?DuplicateVariable@VariableList@@",
+          "va": "0x00437440",
+          "size": 387
+        },
+        {
+          "symbol": "??_GVariable@@",
+          "va": "0x004377C0"
+        },
+        {
+          "symbol": "?fromString@Variable@@",
+          "va": "0x00437940",
+          "size": 112
+        },
+        {
+          "symbol": "?CopyFrom@VariableList@@",
+          "va": "0x004379B0",
+          "size": 298
+        },
+        {
+          "symbol": "?toScript@Variable@@",
+          "va": "0x00437ED0"
+        },
+        {
+          "symbol": "?toScript@VariableList@@",
+          "va": "0x00437FF0"
+        },
+        {
+          "symbol": "?SkipParameters@@",
+          "va": "0x00438100"
+        },
+        {
+          "symbol": "?SkipBlock@@",
+          "va": "0x004382E0"
+        },
+        {
+          "symbol": "?SkipValue@@",
+          "va": "0x004384B0"
+        },
+        {
+          "symbol": "?fromScript@VariableList@@",
+          "va": "0x00438670"
+        },
+        {
+          "symbol": "?ResetVariableWalk@VariableList@@",
+          "va": "0x00438BB0",
+          "size": 69
+        },
+        {
+          "symbol": "?RemoveVariable@VariableList@@",
+          "va": "0x00438EC0"
+        },
+        {
+          "symbol": "?Clear@VariableList@@",
+          "va": "0x00438F90"
+        },
+        {
+          "symbol": "?Updated@Variable@@",
+          "va": "0x00439320"
+        },
+        {
+          "symbol": "??0VariableList@@",
+          "va": "0x004393E0"
+        },
+        {
+          "symbol": "??1VariableList@@",
+          "va": "0x00439460"
+        },
+        {
+          "symbol": "??_GVariableList@@",
+          "va": "0x004396A0"
+        },
+        {
+          "symbol": "?InitSet@VariableList@@",
+          "va": "0x00439780"
+        },
+        {
+          "symbol": "?CreateVariable@VariableList@@",
+          "va": "0x00439800"
+        },
+        {
+          "symbol": "?RenameVariable@VariableList@@",
+          "va": "0x004398A0"
+        },
+        {
+          "symbol": "?GetNextVariable@VariableList@@",
+          "va": "0x004399F0"
+        },
+        {
+          "symbol": "?GetVariable@VariableList@@",
+          "va": "0x00439B40",
+          "size": 268
+        }
+      ]
+    },
+    {
+      "tu": "VariableDataname.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0VariableIndirect@@",
+          "va": "0x00439C50"
+        },
+        {
+          "symbol": "??1VariableIndirect@@",
+          "va": "0x00439C70"
+        },
+        {
+          "symbol": "??_GVariableIndirect@@",
+          "va": "0x00439C80"
+        },
+        {
+          "symbol": "??1VariableDataname@@",
+          "va": "0x00439CA0"
+        },
+        {
+          "symbol": "?ValueUpdated@VariableDataname@@",
+          "va": "0x00439D00"
+        },
+        {
+          "symbol": "?ValueDestroyed@VariableDataname@@",
+          "va": "0x00439D60"
+        },
+        {
+          "symbol": "??_GVariableDataname@@",
+          "va": "0x00439DD0"
+        },
+        {
+          "symbol": "?Updated@VariableDataname@@",
+          "va": "0x00439DF0"
+        },
+        {
+          "symbol": "??0VariableDataname@@",
+          "va": "0x00439F70"
+        }
+      ]
+    },
+    {
+      "tu": "VariableRef.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??1VariableRef@@",
+          "va": "0x0043A020"
+        },
+        {
+          "symbol": "?ValueUpdated@VariableRef@@",
+          "va": "0x0043A090"
+        },
+        {
+          "symbol": "?ValueDestroyed@VariableRef@@",
+          "va": "0x0043A0F0"
+        },
+        {
+          "symbol": "??_GVariableRef@@",
+          "va": "0x0043A180"
+        },
+        {
+          "symbol": "?GetValue@ValueString@@",
+          "va": "0x0043A1A0"
+        },
+        {
+          "symbol": "?Updated@VariableRef@@",
+          "va": "0x0043A1D0"
+        },
+        {
+          "symbol": "??0VariableRef@@",
+          "va": "0x0043A2B0",
+          "size": 187
+        }
+      ]
+    },
+    {
+      "tu": "utils.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?StringBufferInit@@",
+          "va": "0x0042F060",
+          "size": 24
+        },
+        {
+          "symbol": "?MakeTabs@@",
+          "va": "0x0042F080",
+          "size": 113
+        },
+        {
+          "symbol": "?CreateProcessWrapper@@",
+          "va": "0x0042F100",
+          "size": 117
+        },
+        {
+          "symbol": "?NextFileInList@@",
+          "va": "0x0042F180",
+          "size": 166
+        },
+        {
+          "symbol": "?BuildCommandArgsAndWorkingDir@@",
+          "va": "0x0042FBE0",
+          "size": 76
+        },
+        {
+          "symbol": "?RunCommand@@",
+          "va": "0x0042FC30",
+          "size": 366
+        },
+        {
+          "symbol": "?ConvertToFileFormat@@",
+          "va": "0x00430CC0",
+          "size": 360
+        },
+        {
+          "symbol": "?FindBasePath@@",
+          "va": "0x00430E30",
+          "size": 519
+        },
+        {
+          "symbol": "?MakeRelativePath@@",
+          "va": "0x00431040",
+          "size": 828
+        },
+        {
+          "symbol": "?CanWriteFile@@",
+          "va": "0x00431380",
+          "size": 243
+        },
+        {
+          "symbol": "??0DefFileEntry@@",
+          "va": "0x004324F0",
+          "size": 127
+        },
+        {
+          "symbol": "?ParseDefFiles@@",
+          "va": "0x00432BF0",
+          "size": 4082
+        }
+      ]
+    },
+    {
+      "tu": "ObjectInfo.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "??0ObjectInfo@@",
+          "va": "0x00421510",
+          "size": 22
+        },
+        {
+          "symbol": "?Process@ObjectInfo@@",
+          "va": "0x004213B0",
+          "size": 38
+        }
+      ]
+    },
+    {
+      "tu": "parser/parsetree.c",
+      "flags": "c_o2_ob2_gs_nogy",
+      "functions": [
+        {
+          "symbol": "_node_string",
+          "va": "0x00426F50",
+          "size": 5
+        },
+        {
+          "symbol": "_node_int",
+          "va": "0x00426F60",
+          "size": 5
+        },
+        {
+          "symbol": "_node_pos",
+          "va": "0x00426F70",
+          "size": 5
+        },
+        {
+          "symbol": "_node0",
+          "va": "0x00426F80",
+          "size": 17
+        },
+        {
+          "symbol": "_node1",
+          "va": "0x00426FA0",
+          "size": 24
+        },
+        {
+          "symbol": "_node2",
+          "va": "0x00426FC0",
+          "size": 31
+        },
+        {
+          "symbol": "_node3",
+          "va": "0x00426FE0",
+          "size": 38
+        },
+        {
+          "symbol": "_node2_",
+          "va": "0x00427010",
+          "size": 31
+        },
+        {
+          "symbol": "_node4",
+          "va": "0x00427030",
+          "size": 45
+        },
+        {
+          "symbol": "_node5",
+          "va": "0x00427060",
+          "size": 52
+        },
+        {
+          "symbol": "_node6",
+          "va": "0x004270A0",
+          "size": 59
+        },
+        {
+          "symbol": "_node7",
+          "va": "0x004270E0",
+          "size": 66
+        },
+        {
+          "symbol": "_linked_list_end",
+          "va": "0x00427130",
+          "size": 40
+        },
+        {
+          "symbol": "_prepend_node",
+          "va": "0x00427160",
+          "size": 30
+        },
+        {
+          "symbol": "_append_node",
+          "va": "0x00427180",
+          "size": 39
+        },
+        {
+          "symbol": "_append_lists",
+          "va": "0x004271B0",
+          "size": 25
+        },
+        {
+          "symbol": "_Parser_Alloc",
+          "va": "0x004271D0",
+          "size": 5
+        }
+      ]
+    },
+    {
+      "tu": "parser.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?DummyErrorCallback@@",
+          "va": "0x004227D0",
+          "size": 1
+        },
+        {
+          "symbol": "_Error",
+          "va": "0x004227E0",
+          "size": 121
+        },
+        {
+          "symbol": "?GetVariableName@@",
+          "va": "0x00422860",
+          "size": 76
+        },
+        {
+          "symbol": "?EmitOpEquality@@",
+          "va": "0x004228B0",
+          "size": 96
+        },
+        {
+          "symbol": "?EmitOpInequality@@",
+          "va": "0x00422910",
+          "size": 96
+        },
+        {
+          "symbol": "?EmitConstNull@@",
+          "va": "0x00422970",
+          "size": 86
+        },
+        {
+          "symbol": "?EmitOpConditional@@",
+          "va": "0x004229D0",
+          "size": 161
+        },
+        {
+          "symbol": "?EmitOpLogicalAnd@@",
+          "va": "0x00422A80",
+          "size": 96
+        },
+        {
+          "symbol": "?EmitOpLogicalOr@@",
+          "va": "0x00422AE0",
+          "size": 96
+        },
+        {
+          "symbol": "?EmitTypeEnum@@",
+          "va": "0x00422B40",
+          "size": 285
+        },
+        {
+          "symbol": "?EmitTypeInteger@@",
+          "va": "0x00422C60",
+          "size": 101
+        },
+        {
+          "symbol": "?EmitTypeFloat@@",
+          "va": "0x00422CD0",
+          "size": 101
+        },
+        {
+          "symbol": "?EmitTypeColor@@",
+          "va": "0x00422D40",
+          "size": 106
+        },
+        {
+          "symbol": "?EmitTypeMap@@",
+          "va": "0x00422DB0",
+          "size": 86
+        },
+        {
+          "symbol": "?EmitTypeData@@",
+          "va": "0x00422E10",
+          "size": 86
+        },
+        {
+          "symbol": "?GetFloat@@",
+          "va": "0x00422E70",
+          "size": 87
+        },
+        {
+          "symbol": "?EmitConstString@@",
+          "va": "0x00424230",
+          "size": 150
+        },
+        {
+          "symbol": "?EmitConstInt@@",
+          "va": "0x00424410",
+          "size": 195
+        },
+        {
+          "symbol": "?GetVariable@@",
+          "va": "0x004244E0",
+          "size": 560
+        },
+        {
+          "symbol": "?EmitTypeString@@",
+          "va": "0x00424710",
+          "size": 107
+        },
+        {
+          "symbol": "?EmitTypeStringDefault@@",
+          "va": "0x00424780",
+          "size": 157
+        },
+        {
+          "symbol": "?CreateVariable@@",
+          "va": "0x00424820",
+          "size": 112
+        },
+        {
+          "symbol": "?GetErrorLineInfo@@",
+          "va": "0x004248C0",
+          "size": 271
+        },
+        {
+          "symbol": "?ProcessGdtDir@@",
+          "va": "0x004249D0",
+          "size": 392
+        },
+        {
+          "symbol": "?ProcessAllGdtDirs@@",
+          "va": "0x00424B60",
+          "size": 382
+        },
+        {
+          "symbol": "?EmitParameterList@@",
+          "va": "0x00425E10",
+          "size": 199
+        },
+        {
+          "symbol": "?EmitCommand@@",
+          "va": "0x00425EE0",
+          "size": 174
+        },
+        {
+          "symbol": "?EmitObjectInfoCommands@@",
+          "va": "0x00425F90",
+          "size": 126
+        },
+        {
+          "symbol": "?EmitObjectInfo@@",
+          "va": "0x00426010",
+          "size": 215
+        },
+        {
+          "symbol": "?EmitObjectInfoList@@",
+          "va": "0x004260F0",
+          "size": 48
+        },
+        {
+          "symbol": "?EmitTypeStructFields@@",
+          "va": "0x00426660",
+          "size": 254
+        },
+        {
+          "symbol": "?EmitTypeStruct@@",
+          "va": "0x00426760",
+          "size": 96
+        },
+        {
+          "symbol": "?EmitType@@",
+          "va": "0x004267C0",
+          "size": 355
+        },
+        {
+          "symbol": "?EmitVariable@@",
+          "va": "0x00426930",
+          "size": 329
+        },
+        {
+          "symbol": "?EmitVariables@@",
+          "va": "0x00426A80",
+          "size": 175
+        },
+        {
+          "symbol": "?GetParseData@@",
+          "va": "0x00426B60",
+          "size": 695
+        },
+        {
+          "symbol": "?EmitDef@@",
+          "va": "0x00426E20",
+          "size": 250
+        }
+      ]
+    },
+    {
+      "tu": "server.cpp",
+      "flags": "o2_ob2_gs_ehsc_nogy",
+      "functions": [
+        {
+          "symbol": "?Text@StrPtr@@",
+          "va": "0x004271E0",
+          "size": 3
+        },
+        {
+          "symbol": "??0Error@@",
+          "va": "0x004271F0",
+          "size": 16
+        },
+        {
+          "symbol": "?Test@Error@@",
+          "va": "0x00427200",
+          "size": 11
+        },
+        {
+          "symbol": "??0ClientUser@@",
+          "va": "0x00427210",
+          "size": 16
+        },
+        {
+          "symbol": "?Finished@ClientUser@@",
+          "va": "0x00427220",
+          "size": 1
+        },
+        {
+          "symbol": "??_GClientUser@@",
+          "va": "0x00427230",
+          "size": 30
+        },
+        {
+          "symbol": "?BlockChecksum32@@",
+          "va": "0x00427250",
+          "size": 13
+        },
+        {
+          "symbol": "?Server_StrCpyFixSlashes@@",
+          "va": "0x00427260",
+          "size": 141
+        },
+        {
+          "symbol": "?Server_Checksum128ToString@@",
+          "va": "0x004272F0",
+          "size": 43
+        },
+        {
+          "symbol": "?Server_GetFileCrcAndLength@@",
+          "va": "0x00427320",
+          "size": 384
+        },
+        {
+          "symbol": "?Server_Shutdown@@",
+          "va": "0x004274A0",
+          "size": 141
+        },
+        {
+          "symbol": "?Server_Query@@",
+          "va": "0x00427530",
+          "size": 494
+        },
+        {
+          "symbol": "?Server_QueryAffect@@",
+          "va": "0x00427720",
+          "size": 277
+        },
+        {
+          "symbol": "?Server_GetLastInsertId@@",
+          "va": "0x00427840",
+          "size": 221
+        },
+        {
+          "symbol": "?Server_AddSourceFile@@",
+          "va": "0x00427920",
+          "size": 146
+        },
+        {
+          "symbol": "?Server_AddCachedAssetSourceFilesToImport@@",
+          "va": "0x004279C0",
+          "size": 78
+        },
+        {
+          "symbol": "?Server_FindPosInFetchedTargetIdHash@@",
+          "va": "0x00427A10",
+          "size": 54
+        },
+        {
+          "symbol": "?Server_AddToFetchedTargetIdHash@@",
+          "va": "0x00427A50",
+          "size": 88
+        },
+        {
+          "symbol": "?Server_TouchFile@@",
+          "va": "0x00427AB0",
+          "size": 93
+        },
+        {
+          "symbol": "??0FstatClientUser@@",
+          "va": "0x00427B10",
+          "size": 20
+        },
+        {
+          "symbol": "??1FstatClientUser@@",
+          "va": "0x00427B30",
+          "size": 5
+        },
+        {
+          "symbol": "?OutputStat@FstatClientUser@@",
+          "va": "0x00427B40",
+          "size": 221
+        },
+        {
+          "symbol": "?OutputError@FstatClientUser@@",
+          "va": "0x00427C20",
+          "size": 46
+        },
+        {
+          "symbol": "?Server_EscapePerforceFilepath@@",
+          "va": "0x00427C50",
+          "size": 59
+        },
+        {
+          "symbol": "?GetLocalFileVersion@@",
+          "va": "0x00427C90",
+          "size": 103
+        },
+        {
+          "symbol": "?Server_GetFileWriteable@@",
+          "va": "0x00427D00",
+          "size": 136
+        },
+        {
+          "symbol": "?Server_GetSourceFileId@@",
+          "va": "0x00427D90",
+          "size": 82
+        },
+        {
+          "symbol": "?Server_GetTargetFileId@@",
+          "va": "0x00427DF0",
+          "size": 82
+        },
+        {
+          "symbol": "?Server_AbortCachingAsset@@",
+          "va": "0x00427E50",
+          "size": 178
+        },
+        {
+          "symbol": "??_GFstatClientUser@@",
+          "va": "0x004287B0",
+          "size": 30
+        },
+        {
+          "symbol": "?Server_BuildServerPathFromTargetFileId@@",
+          "va": "0x00428DA0",
+          "size": 148
+        },
+        {
+          "symbol": "?Server_FetchTargetFile@@",
+          "va": "0x00428E40",
+          "size": 499
+        },
+        {
+          "symbol": "?Server_FetchCachedAssetId@@",
+          "va": "0x00429040",
+          "size": 109
+        },
+        {
+          "symbol": "?Server_GetSourceFileVersion_Core@@",
+          "va": "0x004290B0",
+          "size": 633
+        },
+        {
+          "symbol": "??0ServerGlob@@",
+          "va": "0x00429970",
+          "size": 46
+        },
+        {
+          "symbol": "??1ServerGlob@@",
+          "va": "0x004299A0",
+          "size": 101
+        },
+        {
+          "symbol": "?Server_AssetChecksumGet@@",
+          "va": "0x0042A570",
+          "size": 442
+        },
+        {
+          "symbol": "?Server_StartCachingAsset@@",
+          "va": "0x0042A730",
+          "size": 322
+        },
+        {
+          "symbol": "?Server_FinishCachingAsset@@",
+          "va": "0x0042A8E0",
+          "size": 316
+        },
+        {
+          "symbol": "?Server_Init@@",
+          "va": "0x0042BE00",
+          "size": 459
+        },
+        {
+          "symbol": "?Server_SelectAsset@@",
+          "va": "0x0042BFD0",
+          "size": 248
+        },
+        {
+          "symbol": "?Server_GetSourceFileVersion@@",
+          "va": "0x0042CA30",
+          "size": 457
+        },
+        {
+          "symbol": "?Server_CheckSourceFileVersion@@",
+          "va": "0x0042CC00",
+          "size": 197
+        },
+        {
+          "symbol": "?Server_CheckCachedAssetId@@",
+          "va": "0x0042CCD0",
+          "size": 78
+        },
+        {
+          "symbol": "?Server_TryCachedAssetId@@",
+          "va": "0x0042CD20",
+          "size": 96
+        },
+        {
+          "symbol": "?Server_FetchCachedAsset@@",
+          "va": "0x0042CD80",
+          "size": 208
+        },
+        {
+          "symbol": "?Server_AddSourceToAsset@@",
+          "va": "0x0042CE50",
+          "size": 931
+        },
+        {
+          "symbol": "?Server_AddTargetToAsset@@",
+          "va": "0x0042D200",
+          "size": 959
+        }
+      ]
+    }
+  ]
+}

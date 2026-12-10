@@ -1,0 +1,14 @@
+[
+  {
+    "rule": "Q2",
+    "file": "assertive.h",
+    "pattern": "__asm { int 3 }",
+    "reason": "VC7.1 13.10.3077 has no __debugbreak() intrinsic; the shipped binary has an inline 0xCC (int 3) in every assert()/assertMsg()/assertx() expansion."
+  },
+  {
+    "rule": "Q2",
+    "file": "q_import.c",
+    "pattern": "__asm {",
+    "reason": "VC7.1 13.10.3077 has no __rdtsc() intrinsic; RDTSC64() in q_import.c reads the time stamp counter with an inline push eax; push edx; rdtsc; mov lo,eax; mov hi,edx; pop edx; pop eax sequence."
+  }
+]
